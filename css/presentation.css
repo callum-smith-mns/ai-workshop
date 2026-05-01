@@ -1,0 +1,168 @@
+/* ── Presentation Mode ── */
+body.presentation-mode {
+  overflow: hidden;
+}
+
+body.presentation-mode .site-header {
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(-100%);
+  transition: all 0.3s;
+}
+
+body.presentation-mode .site-footer {
+  display: none;
+}
+
+body.presentation-mode .site-main {
+  padding: 0;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+body.presentation-mode .content-wrapper {
+  max-width: 100%;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+}
+
+body.presentation-mode .article {
+  border: none;
+  background: transparent;
+  backdrop-filter: none;
+  padding: 0;
+  height: 100%;
+  display: none;
+  flex-direction: column;
+}
+
+body.presentation-mode .article.part--active {
+  display: flex;
+}
+
+body.presentation-mode .article::before {
+  display: none;
+}
+
+body.presentation-mode .article__meta {
+  display: none;
+}
+
+body.presentation-mode .section-divider {
+  display: none;
+}
+
+/* Slides */
+.slide {
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 60px 80px;
+  min-height: 100vh;
+  animation: fadeIn 0.4s ease-out;
+}
+
+body.presentation-mode .slide {
+  display: none;
+}
+
+body.presentation-mode .slide.slide--active {
+  display: flex;
+  flex: 1;
+}
+
+body.presentation-mode .slide h1 {
+  font-size: 3.5rem;
+  margin-bottom: 0.4em;
+}
+
+body.presentation-mode .slide h2 {
+  font-size: 2.4rem;
+  border: none;
+  padding: 0;
+  margin-top: 0;
+}
+
+body.presentation-mode .slide p {
+  font-size: 1.3rem;
+  max-width: 700px;
+  line-height: 1.8;
+}
+
+body.presentation-mode .slide ul,
+body.presentation-mode .slide ol {
+  text-align: left;
+  font-size: 1.2rem;
+  max-width: 600px;
+}
+
+body.presentation-mode .slide li {
+  margin-bottom: 0.8em;
+}
+
+/* Presentation Controls */
+.presentation-controls {
+  display: none;
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  z-index: 2000;
+  gap: 8px;
+  align-items: center;
+}
+
+body.presentation-mode .presentation-controls {
+  display: flex;
+}
+
+.presentation-controls__btn {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  color: var(--color-text);
+  cursor: pointer;
+  transition: all 0.2s;
+  font-size: 1rem;
+}
+
+.presentation-controls__btn:hover {
+  border-color: var(--color-cyan);
+  color: var(--color-cyan);
+}
+
+.presentation-controls__btn--exit {
+  margin-left: 8px;
+  font-size: 0.8rem;
+  border-color: var(--color-error);
+  color: var(--color-error);
+}
+
+.presentation-controls__btn--exit:hover {
+  border-color: var(--color-error);
+  color: var(--color-error);
+  background: rgba(255, 59, 92, 0.1);
+}
+
+.presentation-controls__counter {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: var(--color-text-dim);
+  padding: 0 8px;
+}
+
+/* In blog mode, slides appear as normal content sections */
+body:not(.presentation-mode) .slide {
+  display: block;
+  text-align: left;
+  padding: 0;
+  min-height: auto;
+}

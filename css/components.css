@@ -1,0 +1,126 @@
+/* ── Components ── */
+
+/* Buttons */
+.btn {
+  padding: 10px 20px;
+  background: transparent;
+  border: 1px solid var(--color-cyan);
+  color: var(--color-cyan);
+  font-family: var(--font-display);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.3s;
+  position: relative;
+  overflow: hidden;
+}
+
+.btn:hover {
+  background: rgba(0, 232, 208, 0.1);
+  box-shadow: var(--glow-cyan);
+}
+
+.btn:active {
+  transform: scale(0.97);
+}
+
+.btn--active {
+  background: rgba(0, 232, 208, 0.15);
+  box-shadow: var(--glow-cyan);
+}
+
+/* Navigation Pills */
+.nav-pills {
+  display: flex;
+  gap: 2px;
+  background: var(--color-bg-secondary);
+  border: 1px solid var(--color-border-dim);
+  padding: 3px;
+}
+
+.nav-pill {
+  padding: 8px 16px;
+  font-family: var(--font-display);
+  font-size: 0.65rem;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--color-text-dim);
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.nav-pill:hover {
+  color: var(--color-text);
+}
+
+.nav-pill--active {
+  color: var(--color-cyan);
+  background: var(--color-bg-tertiary);
+  border: 1px solid var(--color-border);
+}
+
+/* Info Panels */
+.info-panel {
+  background: var(--color-bg-secondary);
+  border: 1px solid var(--color-border);
+  padding: 20px 24px;
+  margin: 1.5em 0;
+  position: relative;
+}
+
+.info-panel::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  width: 3px;
+  background: var(--color-cyan);
+}
+
+.info-panel__title {
+  font-family: var(--font-display);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--color-cyan);
+  margin-bottom: 8px;
+}
+
+/* Tags */
+.tag {
+  display: inline-block;
+  padding: 4px 10px;
+  font-size: 0.65rem;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  border: 1px solid var(--color-border);
+  color: var(--color-text-dim);
+}
+
+.tag--highlight {
+  border-color: var(--color-cyan-dim);
+  color: var(--color-cyan);
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+@keyframes scanline {
+  0% { transform: translateY(-100%); }
+  100% { transform: translateY(100vh); }
+}

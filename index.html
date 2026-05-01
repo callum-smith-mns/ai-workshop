@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Workshop — Coding with AI Tools</title>
+  <meta name="description" content="A hands-on workshop for software engineers to understand and adopt AI coding tools.">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/typography.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/starfield.css">
+  <link rel="stylesheet" href="css/presentation.css">
+  <link rel="stylesheet" href="css/code-theme.css">
+</head>
+<body>
+
+  <!-- Animated Starfield Background -->
+  <div id="starfield" class="starfield-container"></div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="site-header__title">AI Workshop</div>
+    <nav class="site-header__nav">
+      <a href="#introduction" class="nav-tab nav-tab--active" data-part="introduction">Part 1: Introduction</a>
+      <a href="#workshop" class="nav-tab" data-part="workshop">Part 2: Workshop</a>
+    </nav>
+    <div class="site-header__actions">
+      <button id="presentation-toggle" class="btn">▶ Present</button>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="site-main">
+    <div class="content-wrapper">
+
+      <!-- Part 1: Introduction -->
+      <article id="introduction" class="article part part--active">
+
+        <div class="article__meta">
+          <span>Part 1</span>
+          <span>Introduction to AI</span>
+        </div>
+
+        <!-- Slide 1: Title -->
+        <section class="slide">
+          <h1>AI-Powered Development</h1>
+          <p>A hands-on workshop for software engineers exploring the frontier of AI coding tools. Learn how to harness intelligent assistants to accelerate your workflow, write better code, and ship faster.</p>
+        </section>
+
+        <hr class="section-divider">
+
+        <!-- Slide 2: How AI Works -->
+        <section class="slide">
+          <h2>How AI Coding Tools Work</h2>
+          <p>Modern AI coding assistants are powered by Large Language Models (LLMs) — neural networks trained on vast amounts of code and natural language. They predict the most likely next tokens given your context, producing code that follows patterns learned from millions of repositories.</p>
+          <div class="info-panel">
+            <div class="info-panel__title">Under the Hood</div>
+            <p>LLMs use transformer architectures with attention mechanisms to understand relationships between code tokens, comments, and structure across your entire file context.</p>
+          </div>
+        </section>
+
+        <hr class="section-divider">
+
+        <!-- Slide 3: Impact on SDLC -->
+        <section class="slide">
+          <h2>Impact on the Development Lifecycle</h2>
+          <p>AI tools are reshaping every phase of the software development lifecycle — from design and implementation to testing, code review, and documentation.</p>
+          <ul>
+            <li><strong>Planning</strong> — Generate user stories, break down tasks, explore architectures</li>
+            <li><strong>Implementation</strong> — Autocomplete, function generation, refactoring</li>
+            <li><strong>Testing</strong> — Generate unit tests, edge cases, and test data</li>
+            <li><strong>Review</strong> — Explain code, spot bugs, suggest improvements</li>
+            <li><strong>Documentation</strong> — Auto-generate docs, README files, and comments</li>
+          </ul>
+        </section>
+
+        <hr class="section-divider">
+
+        <!-- Slide 4: What It Means for Teams -->
+        <section class="slide">
+          <h2>What This Means for Teams</h2>
+          <p>AI tools don't replace engineers — they amplify capabilities. Teams that adopt AI tools effectively can expect shifts in how they work together and allocate effort.</p>
+          <ul>
+            <li>Less time on boilerplate, more time on architecture and design</li>
+            <li>Faster onboarding — AI explains unfamiliar codebases</li>
+            <li>Higher velocity on routine tasks, freeing capacity for innovation</li>
+            <li>New skills required: prompt engineering, output validation</li>
+            <li>Code review evolves — reviewing AI-generated code is a new discipline</li>
+          </ul>
+        </section>
+
+        <hr class="section-divider">
+
+        <!-- Slide 5: The Tool Landscape -->
+        <section class="slide">
+          <h2>The Tool Landscape</h2>
+          <p>A brief overview of the major AI coding tools available today and how they differ in approach, integration, and capability.</p>
+          <ul>
+            <li><strong>GitHub Copilot</strong> — IDE-integrated code completion and chat</li>
+            <li><strong>Cursor</strong> — AI-first code editor</li>
+            <li><strong>ChatGPT / Claude</strong> — General-purpose reasoning and code generation</li>
+            <li><strong>Codeium</strong> — Free AI autocomplete alternative</li>
+          </ul>
+        </section>
+
+        <hr class="section-divider">
+
+        <!-- Slide 6: Key Takeaways -->
+        <section class="slide">
+          <h2>Key Takeaways</h2>
+          <ul>
+            <li>AI tools are collaborators, not replacements</li>
+            <li>Prompt quality directly impacts output quality</li>
+            <li>Always review and understand generated code</li>
+            <li>Use AI for boilerplate; apply human judgment for architecture</li>
+            <li>Continuous learning: tools evolve rapidly</li>
+          </ul>
+        </section>
+
+      </article>
+
+      <!-- Part 2: Hands-on Workshop -->
+      <article id="workshop" class="article part">
+
+        <div class="article__meta">
+          <span>Part 2</span>
+          <span>Hands-On Workshop</span>
+        </div>
+
+        <!-- Slide 1: Workshop Title -->
+        <section class="slide">
+          <h1>Hands-On Workshop</h1>
+          <p>Pair up and build a UI for SpaceTraders — a programmable space-themed game played entirely through HTTP API calls. Use AI coding tools to accelerate your development and see how far you can get.</p>
+        </section>
+
+        <hr class="section-divider">
+
+        <!-- Slide 2: What is SpaceTraders -->
+        <section class="slide">
+          <h2>What is SpaceTraders?</h2>
+          <p>SpaceTraders is an open-universe, multiplayer API game. There is no official client — you build your own. Every action in the game (buying ships, navigating systems, trading goods, mining asteroids) is an HTTP endpoint you call with code.</p>
+          <ul>
+            <li><strong>Explore</strong> — Chart star systems, discover waypoints and markets</li>
+            <li><strong>Trade</strong> — Buy low, sell high across a player-driven economy</li>
+            <li><strong>Mine</strong> — Extract resources from asteroids</li>
+            <li><strong>Expand</strong> — Grow your fleet, upgrade ships, take on faction contracts</li>
+          </ul>
+          <div class="info-panel">
+            <div class="info-panel__title">Key Concept</div>
+            <p>All players share the same universe. Prices fluctuate based on supply and demand driven by real player activity. The game is headless — your UI is whatever you build.</p>
+          </div>
+        </section>
+
+        <hr class="section-divider">
+
+        <!-- Slide 3: The API -->
+        <section class="slide">
+          <h2>The SpaceTraders API</h2>
+          <p>The API is RESTful, fully documented with OpenAPI, and uses bearer token authentication. Here's a taste of what's available:</p>
+<pre class="language-bash" data-lang="bash"><code># Check server status
+curl https://api.spacetraders.io/v2/
+
+# Register a new agent (one-time)
+curl -X POST https://api.spacetraders.io/v2/register \
+  -H "Content-Type: application/json" \
+  -d '{"symbol": "YOUR_CALLSIGN", "faction": "COSMIC"}'
+
+# List your ships (authenticated)
+curl https://api.spacetraders.io/v2/my/ships \
+  -H "Authorization: Bearer YOUR_TOKEN"</code></pre>
+          <p>Key endpoints you'll use:</p>
+          <ul>
+            <li><code>POST /v2/register</code> — Create an agent and get your token</li>
+            <li><code>GET /v2/my/agent</code> — View your agent details and credits</li>
+            <li><code>GET /v2/my/ships</code> — List your fleet</li>
+            <li><code>POST /v2/my/ships/{id}/navigate</code> — Move a ship</li>
+            <li><code>GET /v2/systems/{system}/waypoints</code> — Explore waypoints</li>
+            <li><code>GET /v2/systems/{system}/waypoints/{wp}/market</code> — Check market prices</li>
+          </ul>
+          <div class="info-panel">
+            <div class="info-panel__title">Resources</div>
+            <p><a href="https://spacetraders.io/openapi" target="_blank">API Docs (OpenAPI)</a> &bull; <a href="https://spacetraders.io/quickstart/new-game" target="_blank">Quickstart Guide</a> &bull; <a href="https://discord.gg/UpEfRRjsCT" target="_blank">Discord Community</a></p>
+          </div>
+        </section>
+
+        <hr class="section-divider">
+
+        <!-- Slide 4: Account Setup & Token -->
+        <section class="slide">
+          <h2>Creating Your Account &amp; Token</h2>
+          <p>Before you can register an agent, you need an <strong>account token</strong>. This is the part that trips most people up — the registration endpoint requires a bearer token that you get from the SpaceTraders dashboard, not from the API itself.</p>
+          <div class="info-panel">
+            <div class="info-panel__title">Step 1 — Create an Account</div>
+            <p>Go to <a href="https://my.spacetraders.io" target="_blank">my.spacetraders.io</a> and sign up. Use the "Email a login link" option if it's your first time — this will create your account and let you set a password.</p>
+          </div>
+          <div class="info-panel">
+            <div class="info-panel__title">Step 2 — Get Your Account Token</div>
+            <p>Once logged in, your <strong>Account Token</strong> will be visible on the dashboard. Copy it — this is what you use to authenticate the agent registration call. It is <em>not</em> the same as your agent token.</p>
+          </div>
+          <div class="info-panel">
+            <div class="info-panel__title">Step 3 — Register an Agent</div>
+            <p>Use your account token as the Bearer to register a new agent. The response gives you back an <strong>agent token</strong> — this is what you'll use for all subsequent API calls.</p>
+          </div>
+<pre class="language-bash" data-lang="bash"><code># Register a new agent using your ACCOUNT token
+curl -X POST https://api.spacetraders.io/v2/register \
+  -H "Content-Type: application/json" \
+  -H "Authorization: Bearer YOUR_ACCOUNT_TOKEN" \
+  -d '{
+    "symbol": "YOUR_CALLSIGN",
+    "faction": "COSMIC"
+  }'
+
+# Response includes your AGENT token:
+# {
+#   "data": {
+#     "token": "eyJhbG...",   &lt;-- Save this! Use for all API calls
+#     "agent": { "symbol": "YOUR_CALLSIGN", "credits": 175000, ... }
+#   }
+# }</code></pre>
+          <div class="info-panel">
+            <div class="info-panel__title">Important</div>
+            <p>There are two tokens at play:<br>
+            <strong>Account Token</strong> — from the dashboard, used only to register agents.<br>
+            <strong>Agent Token</strong> — returned from registration, used for all gameplay API calls.<br>
+            Store your agent token safely — if you lose it, you'll need to register a new agent.</p>
+          </div>
+        </section>
+
+        <hr class="section-divider">
+
+        <!-- Slide 5: The Task -->
+        <section class="slide">
+          <h2>Your Mission</h2>
+          <p>Working in pairs, build a web-based UI that lets a player interact with the SpaceTraders API. Use AI coding tools as your co-pilot throughout the entire process.</p>
+          <ul>
+            <li><strong>Register</strong> an agent and authenticate</li>
+            <li><strong>Display</strong> agent info, credits, and fleet status</li>
+            <li><strong>Navigate</strong> ships between waypoints</li>
+            <li><strong>Explore</strong> systems and view market data</li>
+            <li><strong>Stretch:</strong> Implement trading, mining, or a system map</li>
+          </ul>
+          <div class="info-panel">
+            <div class="info-panel__title">Guidelines</div>
+            <p>Use any tech stack you like — React, Vue, vanilla JS, Svelte, whatever you're comfortable with. The goal is to lean on AI tools heavily and see how fast you can ship a working UI.</p>
+          </div>
+        </section>
+
+        <hr class="section-divider">
+
+        <!-- Slide 5: Repo Setup -->
+        <section class="slide">
+          <h2>Setting Up Your Repo</h2>
+          <p>Each pair should create a new repository on GitHub to house your project. Here's how to get started:</p>
+          <div class="info-panel">
+            <div class="info-panel__title">Step 1 — Create the repo</div>
+            <p>Go to <a href="https://github.com/new" target="_blank">github.com/new</a> and create a new public repository in your personal GitHub space.</p>
+          </div>
+<pre class="language-bash" data-lang="bash"><code># Clone your new repo locally
+git clone https://github.com/YOUR_USERNAME/spacetraders-ui.git
+cd spacetraders-ui
+
+# Initialise a project (example with Vite + React)
+npm create vite@latest . -- --template react-ts
+
+# Or if you prefer vanilla JS
+npm create vite@latest . -- --template vanilla
+
+# Install dependencies
+npm install
+
+# Start developing
+npm run dev</code></pre>
+          <div class="info-panel">
+            <div class="info-panel__title">Step 2 — Start building with AI</div>
+            <p>Open the project in your IDE with AI tools enabled. Start by asking your AI to help you set up an API client for SpaceTraders. Use the OpenAPI spec as context. Off you go!!</p>
+          </div>
+        </section>
+
+        <hr class="section-divider">
+
+        <!-- Slide 6: Wrap Up -->
+        <section class="slide">
+          <h2>Workshop Wrap-Up</h2>
+          <ul>
+            <li>Demo time — show the group what you built!</li>
+            <li>What did AI help you build faster?</li>
+            <li>Where did you have to correct or override the AI?</li>
+            <li>What prompting strategies worked best?</li>
+            <li>Would you use this workflow in your day-to-day?</li>
+          </ul>
+          <p>Open discussion, demos, and Q&amp;A.</p>
+        </section>
+
+      </article>
+
+    </div>
+  </main>
+
+  <!-- Presentation Controls (visible in presentation mode) -->
+  <div class="presentation-controls">
+    <button id="pres-prev" class="presentation-controls__btn">‹</button>
+    <span class="presentation-controls__counter">1 / 6</span>
+    <button id="pres-next" class="presentation-controls__btn">›</button>
+    <button id="pres-exit" class="presentation-controls__btn presentation-controls__btn--exit">✕</button>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    AI Workshop &mdash; Built for Engineers, by Engineers
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-javascript.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-typescript.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-python.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-bash.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-json.min.js"></script>
+  <script src="js/starfield.js"></script>
+  <script src="js/presentation.js"></script>
+  <script src="js/includes.js"></script>
+
+</body>
+</html>

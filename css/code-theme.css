@@ -1,0 +1,188 @@
+/* ── Prism.js Custom Theme — Space UI ── */
+
+/* Code block container */
+pre[class*="language-"] {
+  background: #060a10;
+  border: 1px solid var(--color-border);
+  border-left: 3px solid var(--color-cyan);
+  padding: 1.4em 1.6em;
+  margin: 1.5em 0;
+  overflow-x: auto;
+  position: relative;
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  line-height: 1.7;
+  tab-size: 2;
+  -moz-tab-size: 2;
+}
+
+/* Inline code — keep existing style */
+code[class*="language-"],
+pre[class*="language-"] code {
+  font-family: var(--font-mono);
+  color: var(--color-text);
+  background: none;
+  border: none;
+  padding: 0;
+  text-shadow: none;
+  white-space: pre;
+  word-spacing: normal;
+  word-break: normal;
+  word-wrap: normal;
+}
+
+/* Language label (optional, shown via CSS) */
+pre[class*="language-"]::before {
+  content: attr(data-lang);
+  position: absolute;
+  top: 8px;
+  right: 12px;
+  font-family: var(--font-display);
+  font-size: 0.6rem;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--color-text-dim);
+  opacity: 0.6;
+}
+
+/* ── Token Colors ── */
+
+/* Comments */
+.token.comment,
+.token.prolog,
+.token.doctype,
+.token.cdata {
+  color: #4a6178;
+  font-style: italic;
+}
+
+/* Punctuation */
+.token.punctuation {
+  color: #7a8da3;
+}
+
+/* Namespace opacity */
+.token.namespace {
+  opacity: 0.8;
+}
+
+/* Strings & values */
+.token.string,
+.token.attr-value {
+  color: #00ff88;
+}
+
+/* Regex */
+.token.regex {
+  color: #ffaa00;
+}
+
+/* Numbers & booleans */
+.token.number,
+.token.boolean {
+  color: #ff9e64;
+}
+
+/* Operators */
+.token.operator {
+  color: #00e8d0;
+}
+
+/* Tags (HTML/JSX) */
+.token.tag {
+  color: #ff3b5c;
+}
+
+/* Attribute names */
+.token.attr-name {
+  color: #ffaa00;
+}
+
+/* Keywords */
+.token.keyword {
+  color: #c792ea;
+}
+
+/* Functions */
+.token.function {
+  color: #00e8d0;
+}
+
+/* Built-ins & class names */
+.token.builtin,
+.token.class-name {
+  color: #7dd3fc;
+}
+
+/* Variables */
+.token.variable {
+  color: #f0f5fa;
+}
+
+/* Constants */
+.token.constant {
+  color: #ff9e64;
+}
+
+/* Property */
+.token.property {
+  color: #7dd3fc;
+}
+
+/* Selector (CSS) */
+.token.selector {
+  color: #00e8d0;
+}
+
+/* Important / bold */
+.token.important,
+.token.bold {
+  font-weight: bold;
+}
+
+/* Italic */
+.token.italic {
+  font-style: italic;
+}
+
+/* Entity */
+.token.entity {
+  cursor: help;
+}
+
+/* Inserted */
+.token.inserted {
+  color: #00ff88;
+}
+
+/* Deleted */
+.token.deleted {
+  color: #ff3b5c;
+}
+
+/* Changed */
+.token.changed {
+  color: #ffaa00;
+}
+
+/* Template string interpolation */
+.token.template-string .token.interpolation {
+  color: #00e8d0;
+}
+
+/* Line highlighting (optional plugin) */
+.line-highlight {
+  background: rgba(0, 232, 208, 0.06);
+  border-left: 3px solid var(--color-cyan);
+  margin-left: -1.6em;
+  padding-left: calc(1.6em - 3px);
+}
+
+/* Selection */
+pre[class*="language-"]::selection,
+pre[class*="language-"] ::selection,
+code[class*="language-"]::selection,
+code[class*="language-"] ::selection {
+  background: rgba(0, 232, 208, 0.15);
+}
